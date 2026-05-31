@@ -1,0 +1,19 @@
+.section {
+    background-color: gold;
+    width: 20%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.section nav a {
+    display: block;
+    margin: 10px 0;
+    color: black;
+}
+.banner {
+    background: #eee;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+}

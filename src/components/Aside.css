@@ -1,0 +1,15 @@
+.aside {
+    background-color: darkturquoise;
+    width: 20%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.tag-cloud span {
+    display: inline-block;
+    background: white;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 5px;
+}
